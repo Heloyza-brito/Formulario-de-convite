@@ -1,0 +1,10 @@
+.input-date {
+  width: 100%;
+}
+
+.multi-field-container {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  align-items: center;
+}
