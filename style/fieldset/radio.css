@@ -1,0 +1,47 @@
+.radio{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.25rem;
+    background-color: var(--input-base);
+    border-radius: 8px;
+    padding: 4px;
+    border: 1px solid #555;
+}
+
+.radio-label {
+    margin-bottom: 0px;
+}
+
+.radio-button {
+    flex: 1;
+    position: relative; 
+    display: flex;
+    overflow: hidden;
+}
+
+.radio-button input {
+    display: none;
+}
+
+.radio-button label{
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.radio-button label:hover{
+    background-color: var(--shape-button);
+    color: var(--text-heading);
+}
+
+
+

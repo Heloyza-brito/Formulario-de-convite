@@ -16,5 +16,8 @@ label {
     color: var(--text-body);
 }
 
+.info-evento {
+    margin-bottom: 3rem;
+}
 
 
