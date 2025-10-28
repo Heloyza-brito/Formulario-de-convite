@@ -16,3 +16,7 @@
     font: var(--base-md);
     color: var(--placeholder);
 }
+
+#local {
+    height: 44px;
+}
