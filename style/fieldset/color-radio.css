@@ -1,0 +1,44 @@
+.color-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.color-label {
+  font: var(--body-sm);
+  margin-bottom: 1rem;
+}
+
+
+.color-opcoes {
+  display: flex;
+  flex-wrap: nowrap;   
+  gap: 12px;         
+}
+
+
+.color-opcoes input[type="radio"] {
+  display: none;
+}
+
+
+.color-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--color);
+  cursor: pointer;
+  border: 12px solid var(--shape-button);
+  transition: transform 0.2s, border 0.2s;
+}
+
+
+.color-circle:hover {
+  transform: scale(1.1);
+}
+
+
+.color-opcoes input[type="radio"]:checked + .color-circle {
+  border: 3px solid #fff;       
+  box-shadow: 0 0 0 2px var(--color); 
+}

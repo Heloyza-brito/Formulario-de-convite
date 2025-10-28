@@ -55,25 +55,28 @@
                     </div>
 
 
-                    <label id="Tipo" class="radio-label">Tipo</label>
-                    <div class="radio">
-                        <div class="radio-button">
-                        <input type="radio" name="radio" id="radio" value="presencial" checked>
-                        <label for="radio" class="radio-label">
-                        <img class="img-pre" src="icons/building-2.svg" alt="">Presencial</label>
+                    <div class="tipo-local-wrapper">
+                        <div class="tipo-wrapper">
+                            <label id="Tipo" class="">Tipo</label>
+                            <div class="radio">
+                                <div class="radio-button">
+                                    <input type="radio" name="radio" id="presencial" value="presencial" checked>
+                                    <label for="presencial" class="radio-label">
+                                        <img class="icon" src="icons/building-2.svg" alt="">Presencial</label>
+                                </div>
+
+                                <div class="radio-button">
+                                    <input type="radio" name="radio" id="online" value="online">
+                                    <label for="online" class="radio-label">
+                                        <img class="icon" src="icons/video.svg" alt="">On-line</label>
+                                </div>
+                            </div>
                         </div>
 
-
-                        <div class="radio-button">
-                        <input type="radio" name="radio" id="radio" value="online" checked>
-                        <label for="radio" class="radio-label"> 
-                        <img class="img-on" src="icons/video.svg" alt="">On-line</label>
+                        <div class="local-wrapper">
+                            <label for="local">Local</label>
+                            <input type="text" id="local" name="local" placeholder="Link ou endereço">
                         </div>
-                    </div>
-
-                    <div class="local-wrapper">
-                        <label for="local">Local</label>
-                        <input type="text" id="local" name="local" placeholder="Link ou endereço">
                     </div>
 
                     <div class="textarea-wrapper">
@@ -89,8 +92,34 @@
             </div>
             <form>
                 <fieldset>
-                    <div>
-                        
+                    <div class="color-piker">
+                        <label class="color-label">Cor principal</label>
+
+                        <div class="color-opcoes">
+                            <input type="radio" name="cor" id="azul" value="#4da6ff" checked>
+                            <label for="azul" class="color-circle" style="--color: #4da6ff;"></label>
+
+                            <input type="radio" name="cor" id="roxo" value="#8a63ff">
+                            <label for="roxo" class="color-circle" style="--color: #8a63ff;"></label>
+
+                            <input type="radio" name="cor" id="rosa" value="#ff4dff">
+                            <label for="rosa" class="color-circle" style="--color: #ff4dff;"></label>
+
+                            <input type="radio" name="cor" id="vermelho" value="#ff5f73">
+                            <label for="vermelho" class="color-circle" style="--color: #ff5f73;"></label>
+
+                            <input type="radio" name="cor" id="laranja" value="#ff874d">
+                            <label for="laranja" class="color-circle" style="--color: #ff874d;"></label>
+
+                            <input type="radio" name="cor" id="amarelo" value="#ffd84d">
+                            <label for="amarelo" class="color-circle" style="--color: #ffd84d;"></label>
+
+                            <input type="radio" name="cor" id="verde" value="#59ff73">
+                            <label for="verde" class="color-circle" style="--color: #59ff73;"></label>
+
+                            <input type="radio" name="cor" id="ciano" value="#4dffff">
+                            <label for="ciano" class="color-circle" style="--color: #4dffff;"></label>
+                        </div>
                     </div>
                 </fieldset>
             </form>

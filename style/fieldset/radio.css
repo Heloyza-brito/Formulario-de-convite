@@ -16,8 +16,8 @@
 
 .radio-button {
     flex: 1;
-    position: relative; 
     display: flex;
+    position: relative; 
     overflow: hidden;
 }
 
@@ -34,8 +34,8 @@
     padding: 10px 16px;
     border-radius: 8px;
     cursor: pointer;
-    border: 1px solid transparent;
-    transition: background-color 0.3s, border-color 0.3s;
+    border: 1px solid transparent;    color: var(--text-base);
+    transition: background-color 0.3s, border-color 0.3s, color 0.3s;
 }
 
 .radio-button label:hover{
@@ -43,5 +43,13 @@
     color: var(--text-heading);
 }
 
+.radio-button input:checked + label {
+    background-color: var(--shape-button);
+    color: var(--text-heading);
+    border-color: var(--text-heading);
+}
 
-
+.radio-button label img.icon {
+    width: 18px;
+    height: 18px;
+}

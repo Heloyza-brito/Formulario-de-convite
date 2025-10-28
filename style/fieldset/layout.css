@@ -1,0 +1,15 @@
+.tipo-local-wrapper {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.tipo-wrapper {
+    flex: 1;
+    min-width: 0;
+}
+
+.local-wrapper {
+    flex: 1;
+    min-width: 0;
+}
