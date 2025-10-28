@@ -7,9 +7,12 @@
 .tipo-wrapper {
     flex: 1;
     min-width: 0;
+    font: var(--base-sm);
 }
 
 .local-wrapper {
     flex: 1;
     min-width: 0;
+    font: var(--base-md);
+    color: var(--placeholder);
 }

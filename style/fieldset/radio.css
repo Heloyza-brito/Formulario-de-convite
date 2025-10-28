@@ -8,6 +8,7 @@
     border-radius: 8px;
     padding: 4px;
     border: 1px solid #555;
+    height: 44px
 }
 
 .radio-label {
@@ -34,19 +35,28 @@
     padding: 10px 16px;
     border-radius: 8px;
     cursor: pointer;
-    border: 1px solid transparent;    color: var(--text-base);
+    border: 1px solid transparent;   
     transition: background-color 0.3s, border-color 0.3s, color 0.3s;
 }
 
 .radio-button label:hover{
     background-color: var(--shape-button);
     color: var(--text-heading);
+    height: 34px;
 }
 
 .radio-button input:checked + label {
     background-color: var(--shape-button);
     color: var(--text-heading);
-    border-color: var(--text-heading);
+    height: 34px;
+}
+
+.radio-button label img.icon {
+    transition: filter 0.1s ease;
+}
+
+.radio-button input:checked + label img.icon {
+    filter: brightness(0) saturate(100%) invert(45%) sepia(98%) saturate(1116%) hue-rotate(194deg) brightness(103%) contrast(101%);
 }
 
 .radio-button label img.icon {
