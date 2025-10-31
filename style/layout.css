@@ -20,7 +20,7 @@ main {
      
     }
 
-    & img {
+    & .img {
        width: 27px;
        height: 27px;
        opacity: 0.7;

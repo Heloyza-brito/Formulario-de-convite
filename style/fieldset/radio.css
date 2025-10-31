@@ -22,7 +22,8 @@
     overflow: hidden;
 }
 
-.radio-button input {
+.radio-button input[type="radio"],
+.radio-button input[type="file"] {
     display: none;
 }
 
@@ -73,3 +74,17 @@
 }
 
 
+.itens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8.37rem, 1fr));
+}
+
+.tema {    
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
+
+.imagem{
+    opacity: 0.7
+}

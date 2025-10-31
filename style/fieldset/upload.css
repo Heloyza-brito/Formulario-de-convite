@@ -1,0 +1,49 @@
+.arquivo {
+    margin-top: 1.5rem;
+}
+
+.arquivo .file-container {
+    align-items: center;
+    width: fit-content;
+    background-color: var(--shape-button);
+    border-radius: 8px;
+    padding: 4px;
+    
+    height: 44px;
+}
+
+.arquivo .file-wrapper {
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+
+.arquivo .file-input {
+    display: none;
+}
+
+.arquivo .file-label {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: white;
+    transition: all 0.3s;
+    height: 34px;
+}
+
+/* Quando um arquivo é selecionado */
+.arquivo .file-input:active + .file-label,
+.arquivo .file-wrapper.file-selected .file-label {
+    background-color: var(--shape-button);
+    color: var(--text-heading);
+    border-color: #4da6ff;
+}
+
+.arquivo .file-icon {
+    width: 18px;
+    height: 18px;
+}

@@ -31,7 +31,7 @@
                 <h1>Crie seu convite</h1>
             </div>
             <div class="info">
-                <img src="icons/calendar.svg" alt="">
+                <img class="img" src="icons/calendar.svg" alt="">
                 <span>Sobre o evento</span>
             </div>
 
@@ -137,81 +137,106 @@
                         <label class="color-label">Tema do evento</label>
 
                         <div class="itens">
-
                             <div class="tema">
-                                <input type="radio" name="radio" id="aniversario" value="aniversario" checked>
-                                <label for="aniversario" >
-                                    <img class="imagem" src="icons/Image.svg" alt="">Aniversario</label>
+                                <input type="radio" name="tema" id="aniversario" value="aniversario" checked>
+                                <label for="aniversario">
+                                    <img class="imagem" src="icons/Image.svg" alt="">Aniversário</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="infantil" value="infantil" checked>
-                                <label for="infantil" >
+                                <input type="radio" name="tema" id="infantil" value="infantil">
+                                <label for="infantil">
                                     <img class="imagem" src="icons/Image (6).svg" alt="">Infantil</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="formatura" value="formatura" checked>
-                                <label for="formatura" >
+                                <input type="radio" name="tema" id="formatura" value="formatura">
+                                <label for="formatura">
                                     <img class="imagem" src="icons/Image (2).svg" alt="">Formatura</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="casamento" value="casamento" checked>
-                                <label for="casamento" >
+                                <input type="radio" name="tema" id="casamento" value="casamento">
+                                <label for="casamento">
                                     <img class="imagem" src="icons/Image (3).svg" alt="">Casamento</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="cha-de-bebe" value="cha-de-bebe" checked>
-                                <label for="cha-de-bebe" >
-                                    <img class="imagem" src="icons/Image (4).svg" alt="">Chá de bebe</label>
+                                <input type="radio" name="tema" id="cha-de-bebe" value="cha-de-bebe">
+                                <label for="cha-de-bebe">
+                                    <img class="imagem" src="icons/Image (4).svg" alt="">Chá de bebê</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="cha-de-panela" value="cha-de-panela" checked>
-                                <label for="cha-de-panela" >
+                                <input type="radio" name="tema" id="cha-de-panela" value="cha-de-panela">
+                                <label for="cha-de-panela">
                                     <img class="imagem" src="icons/Image (5).svg" alt="">Chá de panela</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="carnaval" value="carnaval" checked>
-                                <label for="carnaval" >
+                                <input type="radio" name="tema" id="carnaval" value="carnaval">
+                                <label for="carnaval">
                                     <img class="imagem" src="icons/Image (7).svg" alt="">Carnaval</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="pascoa" value="pascoa" checked>
-                                <label for="pascoa" >
-                                    <img class="imagem" src="icons/Image (8).svg" alt="">Pascoa</label>
+                                <input type="radio" name="tema" id="pascoa" value="pascoa">
+                                <label for="pascoa">
+                                    <img class="imagem" src="icons/Image (8).svg" alt="">Páscoa</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="sao-joao" value="sao-joao" checked>
-                                <label for="sao-joao" >
+                                <input type="radio" name="tema" id="sao-joao" value="sao-joao">
+                                <label for="sao-joao">
                                     <img class="imagem" src="icons/Image (9).svg" alt="">São João</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="halloween" value="halloween" checked>
-                                <label for="halloween" >
+                                <input type="radio" name="tema" id="halloween" value="halloween">
+                                <label for="halloween">
                                     <img class="imagem" src="icons/Image (10).svg" alt="">Halloween</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="natal" value="natal" checked>
-                                <label for="natal" >
+                                <input type="radio" name="tema" id="natal" value="natal">
+                                <label for="natal">
                                     <img class="imagem" src="icons/Image (11).svg" alt="">Natal</label>
                             </div>
 
                             <div class="tema">
-                                <input type="radio" name="radio" id="outro" value="outro" checked>
-                                <label for="outro" >
+                                <input type="radio" name="tema" id="outro" value="outro">
+                                <label for="outro">
                                     <img class="imagem" src="icons/Image (12).svg" alt="">Outro</label>
                             </div>
-                            
                         </div>
                     </div>
+
+                    <div class="estilo">
+                        <label class="color-label">Estilo</label>
+
+                        <div class="switch-wrapper">
+                            <input type="checkbox" id="tema-escuro" class="switch-checkbox">
+                            <label for="tema-escuro" class="switch-label">
+                                <span class="switch-button"></span>
+                                <span class="switch-text"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="arquivo">
+                        <label class="color-label">Foto de capa</label>
+
+                        <div class="file-container">
+                            <div class="file-wrapper">
+                                <input type="file" id="foto-capa" class="file-input" accept="image/*">
+                                <label for="foto-capa" class="file-label">
+                                    <img class="file-icon" src="icons/upload.svg" alt="">Selecionar</label>
+                            </div>
+                        </div>
+
+                        <label class="color-label">Nenhum arquivo selecionaddo</label>
+                    </div>
+
                 </fieldset>
 
 
