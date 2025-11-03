@@ -13,8 +13,8 @@
 
     --logo: 400 2.5rem var(--font-family3);
 
-    --heading-md: 700 1.75rem var(--font-family1);
-    --heading-sm: 700 1.125/auto var(--font-family1);
+    --heading-md: 700 1.12rem var(--font-family1);
+    --heading-sm: 700 1.125 var(--font-family1);
 
     --body-md: 300 1rem var(--font-family2);
     --body-sm: 400 0.875rem var(--font-family2);

@@ -1,0 +1,58 @@
+.termos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.termos1 {
+    margin-bottom: 3rem;
+}
+    
+
+
+input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: transparent;
+    border: 1.5px solid var(--brand-light);
+    width: 18px;
+    height: 18px;
+    border-radius: 3px;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+
+input[type="checkbox"]:hover {
+    border-color: var(--brand-light);
+}
+
+
+input[type="checkbox"]:checked {
+    background-color: transparent;
+    border-color: var(--brand-light);
+}
+
+
+input[type="checkbox"]:checked::after {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 1px;
+    width: 5px;
+    height: 9px;
+    border: solid var(--brand-light);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+strong {
+    color: var(--brand-light);
+    text-decoration: none;
+}
+
+strong:hover {
+    text-decoration: underline;
+}

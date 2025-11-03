@@ -1,0 +1,30 @@
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 2rem;
+}
+
+.btn-criar-convite {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--brand-dark);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    width: 177px;
+    height: 48px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.btn-criar-convite:hover {
+    background-color: var(--brand-light);
+}
+
+.btn-criar-convite img {
+    width: 20px;
+    height: 20px;
+}

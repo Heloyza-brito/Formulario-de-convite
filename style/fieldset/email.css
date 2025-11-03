@@ -1,0 +1,18 @@
+.input-email {
+  width: 100%;
+}
+
+.multi-field-container {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  align-items: center;
+}
+
+hr {
+    color: var(--input-stroke);
+    background-color: var(--input-stroke);
+    height: 2px;
+    border: none;
+    margin-bottom: 2.5rem;
+}

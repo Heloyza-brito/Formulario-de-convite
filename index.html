@@ -211,35 +211,118 @@
                         </div>
                     </div>
 
-                    <div class="estilo">
-                        <label class="color-label">Estilo</label>
+                    <div class="estilo-arquivo-wrapper">
+                        <div class="estilo">
+                            <label class="color-label">Estilo</label>
 
-                        <div class="switch-wrapper">
-                            <input type="checkbox" id="tema-escuro" class="switch-checkbox">
-                            <label for="tema-escuro" class="switch-label">
-                                <span class="switch-button"></span>
-                                <span class="switch-text"></span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <div class="arquivo">
-                        <label class="color-label">Foto de capa</label>
-
-                        <div class="file-container">
-                            <div class="file-wrapper">
-                                <input type="file" id="foto-capa" class="file-input" accept="image/*">
-                                <label for="foto-capa" class="file-label">
-                                    <img class="file-icon" src="icons/upload.svg" alt="">Selecionar</label>
+                            <div class="switch-wrapper">
+                                <input type="checkbox" id="tema-escuro" class="switch-checkbox">
+                                <label for="tema-escuro" class="switch-label">
+                                    <span class="switch-button"></span>
+                                    <span class="switch-text"></span>
+                                </label>
                             </div>
                         </div>
 
-                        <label class="color-label">Nenhum arquivo selecionaddo</label>
+                        <div class="arquivo">
+                            <label class="color-label">Foto de capa</label>
+
+                            <div class="file-container">
+                                <div class="file-wrapper">
+                                    <input type="file" id="foto-capa" class="file-input" accept="image/*">
+                                    <label for="foto-capa" class="file-label">
+                                        <img class="file-icon" src="icons/upload.svg" alt="">
+                                        <span>Selecionar</span>
+                                    </label>
+                                </div>
+                                <label class="color-label file-name">Nenhum arquivo selecionado</label>
+                            </div>
+                        </div>
+                    </div>
+                </fieldset>
+            </form>
+
+            <div class="info">
+                <img src="icons/contact01.svg" alt="">
+                <span>Dados para contato</span>
+            </div>
+
+            <form>
+                <fieldset>
+                    <div class="input-wrapper">
+                        <label for="fullname">Nome</label>
+                        <input type="text" 
+                               id="fullname" 
+                               name="fullname" 
+                               placeholder="Nome completo" 
+                               required>
+                        <div class="error-message">
+                            <img src="icons/circle-alert.svg" alt="">
+                            <span class="danger">Campo obrigatório</span>
+                        </div>
                     </div>
 
+                    <div class="multi-field-container">
+                        <div class="input-email">
+                            <label for="email">Email</label>
+                            <input type="email" 
+                                   name="email" 
+                                   id="email" 
+                                   pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                                   placeholder="exemplo@gmail.com"
+                                   required>
+                            <div class="error-message">
+                                <img src="icons/circle-alert.svg" alt="">
+                                <span class="danger">Email incorreto</span>
+                            </div>
+                        </div>
+
+                        <div class="input-tel">
+                            <label for="telefone">Telefone</label>
+                            <input type="number" 
+                                   name="telefone" 
+                                   id="telefone" 
+                                   min="0"
+                                   maxlength="11"
+                                   placeholder="(xx) xxxxx-xxxx"
+                                   oninput="this.value=this.value.slice(0,11)"
+                                   required>
+                            <div class="error-message">
+                                <img src="icons/circle-alert.svg" alt="">
+                                <span class="danger">Telefone incorreto</span>
+                            </div>
+                        </div>
+                    </div>
+                </fieldset>
+                <br>
+
+                <hr>
+
+                <fieldset class="termos1">
+                    <label class="termos">
+                        <input type="checkbox" required>
+                        Li e concordo com os  <strong>Termos e Condições</strong> e com a <strong>Politica de Privacidade</strong>
+                    </label>
+
+                    <label class="termos">
+                        <input type="checkbox">
+                        Aceito receber atualizações e promoções por e-mail
+                    </label>
+
+                    <label class="termos"> 
+                        <input type="checkbox">
+                        Aceito receber atualizações e promoções por SMS
+                    </label>
                 </fieldset>
 
-
+                <fieldset>
+                    <div class="button-container">
+                        <button type="submit" class="btn-criar-convite">
+                            <img src="icons/ticket.svg" alt="">
+                            <span>Gerar convite</span>
+                        </button>
+                    </div>
+                </fieldset>
             </form>
         </main>
     </div>
